@@ -499,7 +499,7 @@ your host UID and GID so generated files are owned by your user. Without
 `--user`, the image runs as the non-root `app` user (UID 10001), which needs write
 access to the mounted directories.
 
-The [PISA base-image template](https://github.com/PDBe-KB/pisa/blob/v2.1.2/Dockerfile)
+The [PISA base-image template](https://github.com/PDBe-KB/pisa/blob/main/Dockerfile)
 uses `/data` for session storage. The service substitutes a temporary session
 directory; the assembly workflow keeps `/data`, so the mounted directory itself
 must be writable and may also contain PISA session files.
